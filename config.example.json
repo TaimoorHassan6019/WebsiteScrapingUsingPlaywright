@@ -1,0 +1,28 @@
+{
+  "projectName": "my-approved-site-export",
+  "approvedDomain": "example.com",
+  "mode": "offline",
+  "inputPath": "./fixtures",
+  "outputFolder": "./output",
+  "allowedFields": ["title", "description", "price", "category", "url"],
+  "primaryKey": "title",
+  "maxPages": 10,
+  "delayRange": [1000, 3000],
+  "concurrency": 1,
+  "headless": true,
+  "storageStatePath": "./storage-state.json",
+  "selectors": [
+    { "field": "title", "selector": "h1.product-title" },
+    { "field": "description", "selector": "div.product-description" },
+    { "field": "price", "selector": "span.product-price" },
+    { "field": "category", "selector": "span.product-category" },
+    { "field": "url", "selector": "link[rel='canonical']", "attribute": "href" }
+  ],
+  "pagination": {
+    "nextSelector": "a.next-page",
+    "maxPages": 10,
+    "itemLinkSelector": "a.product-link"
+  },
+  "listingUrl": "/products",
+  "dryRun": false
+}

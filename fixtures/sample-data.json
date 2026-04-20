@@ -1,0 +1,23 @@
+[
+  {
+    "title": "USB-C Charging Cable",
+    "description": "Braided 6ft USB-C to USB-C fast charging cable, 100W PD support.",
+    "price": "$12.99",
+    "category": "Accessories",
+    "url": "https://example.com/products/usb-c-cable"
+  },
+  {
+    "title": "Laptop Backpack",
+    "description": "Water-resistant 15.6\" laptop backpack with USB charging port and anti-theft pocket.",
+    "price": "$49.99",
+    "category": "Accessories",
+    "url": "https://example.com/products/laptop-backpack"
+  },
+  {
+    "title": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with silent clicks and adjustable DPI up to 4000.",
+    "price": "$29.99",
+    "category": "Electronics",
+    "url": "https://example.com/products/wireless-mouse"
+  }
+]

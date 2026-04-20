@@ -1,0 +1,47 @@
+{
+  "name": "safe-data-export",
+  "version": "1.0.0",
+  "description": "Compliance-first data export tool for operator-owned or authorized websites",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/cli/index.ts",
+    "run": "tsx src/cli/index.ts",
+    "run:offline": "tsx src/cli/index.ts --mode offline",
+    "run:live": "tsx src/cli/index.ts --mode live",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "create-session": "tsx src/cli/create-session.ts",
+    "scrape:jsp": "tsx src/jspakistan-scraper.ts"
+  },
+  "keywords": [
+    "data-export",
+    "playwright",
+    "compliance",
+    "scraper"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/papaparse": "^5.5.2",
+    "pino-pretty": "^11.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.0",
+    "papaparse": "^5.4.0",
+    "pino": "^9.0.0",
+    "playwright": "^1.44.0",
+    "tsx": "^4.7.0",
+    "zod": "^3.23.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
